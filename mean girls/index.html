@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Girl Dress Up - Y2K Pink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>💖 Hot Girl Y2K 💖</h1>
+        
+        <div class="content">
+            <div id="wardrobe">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="tops">Tops</button>
+                    <button class="tab-btn" data-category="bottoms">Bottoms</button>
+                    <button class="tab-btn" data-category="socks">Socks</button>
+                    <button class="tab-btn" data-category="shoes">Shoes</button>
+                </div>
+                <div id="item-grid" class="item-grid">
+                    </div>
+            </div>
+
+            <div id="character-view">
+                <div class="char-switch-buttons">
+                    <button id="switch-char-1" class="active">Char 1</button>
+                    <button id="switch-char-2">Char 2</button>
+                </div>
+                
+                <div id="character" class="char1">
+                    <div class="layer body"></div>
+                    <div class="layer shoes" id="shoes-layer"></div>
+                    <div class="layer socks" id="socks-layer"></div>
+                    <div class="layer bottoms" id="bottoms-layer"></div>
+                    <div class="layer tops" id="tops-layer"></div>
+                    <div class="layer hair"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

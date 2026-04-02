@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+:root {
+    --pink-hot: #FF1493;
+    --pink-baby: #FFB6C1;
+    --pink-soft: #FFF0F5;
+    --y2k-blue: #00BFFF;
+    --gold: #FFD700;
+}
+
+body {
+    background: radial-gradient(circle, #ffdef2 0%, #fbbad8 100%);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    background: white;
+    border: 6px double var(--pink-hot);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 15px 15px 0px var(--pink-baby);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: var(--pink-hot);
+    margin: 0 0 20px 0;
+    font-size: 2.5rem;
+    text-shadow: 3px 3px 0px var(--pink-soft);
+}
+
+.content {
+    display: flex;
+    gap: 40px;
+}
+
+/* --- 옷장(Wardrobe) 디자인 --- */
+#wardrobe {
+    width: 320px;
+    background: var(--pink-soft);
+    border: 3px solid var(--pink-baby);
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.category-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    background: white;
+    border-radius: 10px;
+    color: var(--pink-hot);
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px var(--pink-baby);
+}
+
+.tab-btn.active {
+    background: var(--pink-hot);
+    color: white;
+}
+
+.item-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.item-card {
+    background: white;
+    border: 2px solid var(--pink-baby);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.item-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--pink-hot);
+    background: #fff9fb;
+}
+
+/* --- 캐릭터 레이어 (디테일 구현) --- */
+#character {
+    position: relative;
+    width: 220px;
+    height: 450px;
+    background: #fff;
+    border: 4px solid var(--pink-baby);
+    border-radius: 100px 100px 20px 20px;
+    overflow: hidden;
+}
+
+.layer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 캐릭터 기본 몸선 */
+.body {
+    background: #ffe4b5; /* Char 1 기본 살색 */
+    width: 80px;
+    height: 320px;
+    margin-left: 70px;
+    margin-top: 50px;
+    border-radius: 40px;
+}
+
+#character.char2 .body { background: #f5deb3; } /* Char 2 살색 */
+
+.hair {
+    background: var(--gold);
+    width: 100px;
+    height: 120px;
+    margin-left: 60px;
+    margin-top: 30px;
+    border-radius: 50px 50px 20px 20px;
+    z-index: 10;
+}
+
+#character.char2 .hair { background: #4
